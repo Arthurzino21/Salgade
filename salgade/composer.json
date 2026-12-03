@@ -1,0 +1,8 @@
+{
+    "name": "ifba/salgade",
+    "description": "Loja Salgadê - projeto de Desenvolvimento Web (PHP procedural + MySQL)",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
